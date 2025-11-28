@@ -1,0 +1,4 @@
+aiogram>=3.0
+notion-client
+aiohttp
+python-dotenv
